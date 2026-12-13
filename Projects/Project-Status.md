@@ -2,7 +2,7 @@
 
 Project: VLSI Learning Repository
 
-Status: Initial development
+Status: Digital design completed
 
 Next Goal: Complete VLSI documentation.
 
