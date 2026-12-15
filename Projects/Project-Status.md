@@ -2,7 +2,6 @@
 
 Project: VLSI Learning Repository
 
-Status: Digital design completed
+Status: Digital and Analog design completed
 
 Next Goal: Complete VLSI documentation.
-
